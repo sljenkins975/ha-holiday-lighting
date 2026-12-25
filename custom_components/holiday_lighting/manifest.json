@@ -1,0 +1,24 @@
+{
+  "domain": "holiday_lighting",
+  "name": "Holiday Lighting",
+  "codeowners": [
+    "@sljenkins975"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "calendar",
+    "frontend",
+    "http",
+    "light",
+    "panel_custom",
+    "select",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/sljenkins975/ha-holiday-lighting",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/sljenkins975/ha-holiday-lighting/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.1.0"
+}

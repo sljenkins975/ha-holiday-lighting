@@ -1,0 +1,16 @@
+{
+  "title": "Holiday Lighting",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Choose your calendar and outdoor light",
+        "description": "Use your existing holiday calendar. The new scheduler starts paused. Open Holiday Lighting in the sidebar to review your indoor WLED controllers and outdoor capabilities.",
+        "data": {
+          "calendar": "Holiday calendar",
+          "outdoor": "Outdoor string lights"
+        }
+      }
+    },
+    "abort": {"already_configured": "Holiday Lighting is already set up. Open it from the sidebar."}
+  }
+}
