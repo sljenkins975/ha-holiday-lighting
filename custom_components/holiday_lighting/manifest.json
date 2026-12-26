@@ -1,6 +1,7 @@
 {
   "domain": "holiday_lighting",
   "name": "Holiday Lighting",
+  "categories": ["lighting.lighting_systems"],
   "codeowners": [
     "@sljenkins975"
   ],
