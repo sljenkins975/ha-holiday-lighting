@@ -1,5 +1,10 @@
 # Changes
 
+## 1.1.1
+
+- Show the installed panel version below the schedule status on desktop and mobile.
+- Add the lighting systems category for Home Assistant.
+
 ## 1.1.0
 
 - First release for installation as a HACS custom integration.

@@ -18,7 +18,10 @@ assert json.loads((component/"translations/en.json").read_text()) == json.loads(
 assert (component/"brand/icon.png").read_bytes().startswith(b"\x89PNG")
 version = manifest["version"]
 assert re.fullmatch(r"[0-9]+[.][0-9]+[.][0-9]+",version)
-assert "v" + version in (component/"panel.js").read_text()
+panel = (component/"panel.js").read_text()
+assert f'const PANEL_VERSION = "v{version}";' in panel
+assert '${PANEL_VERSION}' in panel.split("<footer>")[1].split("</footer>")[0]
+assert manifest["categories"] == ["lighting.lighting_systems"]
 assert "?v=" + version in (component/"__init__.py").read_text()
 assert "## " + version in Path("CHANGELOG.md").read_text()
 if os.getenv("GITHUB_REF_TYPE") == "tag":

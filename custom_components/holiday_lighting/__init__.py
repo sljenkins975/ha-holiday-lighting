@@ -51,7 +51,7 @@ async def async_setup_entry(hass, entry):
         webcomponent_name="holiday-lighting-panel",
         sidebar_title=TITLE,
         sidebar_icon="mdi:string-lights",
-        module_url=STATIC + "?v=1.1.0",
+        module_url=STATIC + "?v=1.1.1",
         require_admin=True,
     )
     hass.data[DOMAIN] = engine
